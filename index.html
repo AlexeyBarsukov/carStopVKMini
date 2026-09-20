@@ -187,7 +187,9 @@
 	<script src="code1.js" crossorigin="anonymous"></script>
 	<script src="code2.js" crossorigin="anonymous"></script>
 	<script src="data.js" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/@vkontakte/vk-bridge/dist/browser.min.js"></script>
+	<script src="hidden-ui-clickguard.js" crossorigin="anonymous"></script>
+	<script src="libs/vk-bridge.browser.min.js" crossorigin="anonymous"></script>
+	<script src="vk-ads.js" crossorigin="anonymous"></script>
 
 </head>
 <body>
@@ -214,24 +216,7 @@
 	</script>
 
 
-<script>
-  vkBridge.send("VKWebAppInit", {});
-</script>
-<script>
-  vkBridge.send('VKWebAppShowBannerAd', {
-    banner_location: 'bottom'
-  })
-    .then((data) => {
-      if (data.result) {
-        // Баннерная реклама отобразилась
-      }
-    })
-    .catch((error) => {
-      // Ошибка
-      console.log(error);
-    });
-</script>
-
+<!-- VKWebAppInit и баннер живут в vk-ads.js -->
 
 <script>
 	document.addEventListener('contextmenu', function(event) {
