@@ -593,7 +593,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 /* Reuse gdjs.Title_32ScreenCode.GDGdevelopGLogoWhiteObjects3 */
 {for(var i = 0, len = gdjs.Title_32ScreenCode.GDGdevelopGLogoWhiteObjects3.length ;i < len;++i) {
-    gdjs.Title_32ScreenCode.GDGdevelopGLogoWhiteObjects3[i].setColor("189;16;224");
+    gdjs.Title_32ScreenCode.GDGdevelopGLogoWhiteObjects3[i].setColor("255;206;64");
 }
 }}
 
@@ -724,7 +724,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("SpeedrunMode_Text"), gdjs.Title_32ScreenCode.GDSpeedrunMode_9595TextObjects3);
 {for(var i = 0, len = gdjs.Title_32ScreenCode.GDSpeedrunMode_9595TextObjects3.length ;i < len;++i) {
-    gdjs.Title_32ScreenCode.GDSpeedrunMode_9595TextObjects3[i].setColor("189;16;224");
+    gdjs.Title_32ScreenCode.GDSpeedrunMode_9595TextObjects3[i].setColor("255;206;64");
 }
 }}
 
@@ -791,7 +791,7 @@ isConditionTrue_0 = false;
 if (isConditionTrue_0) {
 /* Reuse gdjs.Title_32ScreenCode.GDViewLeaderboard_9595TextObjects3 */
 {for(var i = 0, len = gdjs.Title_32ScreenCode.GDViewLeaderboard_9595TextObjects3.length ;i < len;++i) {
-    gdjs.Title_32ScreenCode.GDViewLeaderboard_9595TextObjects3[i].setColor("189;16;224");
+    gdjs.Title_32ScreenCode.GDViewLeaderboard_9595TextObjects3[i].setColor("255;206;64");
 }
 }}
 

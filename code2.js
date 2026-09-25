@@ -327,10 +327,10 @@ if (isConditionTrue_0) {
 /* Reuse gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4 */
 /* Reuse gdjs.LeaderboardCode.GDPauseButtonObjects4 */
 {for(var i = 0, len = gdjs.LeaderboardCode.GDPauseButtonObjects4.length ;i < len;++i) {
-    gdjs.LeaderboardCode.GDPauseButtonObjects4[i].setColor("189;16;224");
+    gdjs.LeaderboardCode.GDPauseButtonObjects4[i].setColor("215;228;245");
 }
 for(var i = 0, len = gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4.length ;i < len;++i) {
-    gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4[i].setColor("189;16;224");
+    gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4[i].setColor("255;206;64");
 }
 }}
 
@@ -508,10 +508,10 @@ if (isConditionTrue_0) {
 gdjs.copyArray(runtimeScene.getObjects("GdevelopGLogoWhite"), gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4);
 /* Reuse gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4 */
 {for(var i = 0, len = gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4.length ;i < len;++i) {
-    gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4[i].setColor("189;16;224");
+    gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4[i].setColor("255;206;64");
 }
 }{for(var i = 0, len = gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4.length ;i < len;++i) {
-    gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4[i].setColor("189;16;224");
+    gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4[i].setColor("255;206;64");
 }
 }}
 
@@ -541,10 +541,10 @@ if (isConditionTrue_0) {
 /* Reuse gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4 */
 gdjs.copyArray(runtimeScene.getObjects("OpenGDevelop_Text"), gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4);
 {for(var i = 0, len = gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4.length ;i < len;++i) {
-    gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4[i].setColor("189;16;224");
+    gdjs.LeaderboardCode.GDOpenGDevelop_9595TextObjects4[i].setColor("255;206;64");
 }
 }{for(var i = 0, len = gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4.length ;i < len;++i) {
-    gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4[i].setColor("189;16;224");
+    gdjs.LeaderboardCode.GDGdevelopGLogoWhiteObjects4[i].setColor("255;206;64");
 }
 }}
 

@@ -1237,7 +1237,7 @@ gdjs.copyArray(runtimeScene.getObjects("NextLevel_Button"), gdjs.GameCode.GDNext
 {gdjs.evtTools.sound.playSoundOnChannel(runtimeScene, "G4F SFX05 - Casual - SLO sfx_unlock_level_02.aac", 4, false, 50, 1);
 }{gdjs.evtTools.camera.showLayer(runtimeScene, "Overlay");
 }{for(var i = 0, len = gdjs.GameCode.GDNextLevel_9595ButtonObjects3.length ;i < len;++i) {
-    gdjs.GameCode.GDNextLevel_9595ButtonObjects3[i].SetLabelText("След этап", (typeof eventsFunctionContext !== 'undefined' ? eventsFunctionContext : undefined));
+    gdjs.GameCode.GDNextLevel_9595ButtonObjects3[i].SetLabelText("Дальше", (typeof eventsFunctionContext !== 'undefined' ? eventsFunctionContext : undefined));
 }
 }}
 
@@ -1298,7 +1298,7 @@ gdjs.copyArray(runtimeScene.getObjects("Car"), gdjs.GameCode.GDCarObjects4);
 gdjs.copyArray(runtimeScene.getObjects("NextLevel_Button"), gdjs.GameCode.GDNextLevel_9595ButtonObjects4);
 {gdjs.evtTools.camera.showLayer(runtimeScene, "Overlay");
 }{for(var i = 0, len = gdjs.GameCode.GDNextLevel_9595ButtonObjects4.length ;i < len;++i) {
-    gdjs.GameCode.GDNextLevel_9595ButtonObjects4[i].SetLabelText("Пауза", (typeof eventsFunctionContext !== 'undefined' ? eventsFunctionContext : undefined));
+    gdjs.GameCode.GDNextLevel_9595ButtonObjects4[i].SetLabelText("Продолжить", (typeof eventsFunctionContext !== 'undefined' ? eventsFunctionContext : undefined));
 }
 }{gdjs.physics2.setTimeScale(gdjs.GameCode.mapOfGDgdjs_9546GameCode_9546GDCarObjects4Objects, "Physics2", 0);
 }{gdjs.evtTools.runtimeScene.setTimeScale(runtimeScene, 0);
@@ -1539,10 +1539,10 @@ if (isConditionTrue_0) {
 /* Reuse gdjs.GameCode.GDGdevelopGLogoWhiteObjects4 */
 /* Reuse gdjs.GameCode.GDPauseButtonObjects4 */
 {for(var i = 0, len = gdjs.GameCode.GDPauseButtonObjects4.length ;i < len;++i) {
-    gdjs.GameCode.GDPauseButtonObjects4[i].setColor("189;16;224");
+    gdjs.GameCode.GDPauseButtonObjects4[i].setColor("215;228;245");
 }
 for(var i = 0, len = gdjs.GameCode.GDGdevelopGLogoWhiteObjects4.length ;i < len;++i) {
-    gdjs.GameCode.GDGdevelopGLogoWhiteObjects4[i].setColor("189;16;224");
+    gdjs.GameCode.GDGdevelopGLogoWhiteObjects4[i].setColor("255;206;64");
 }
 }}
 
